@@ -1,5 +1,25 @@
 # 🥗 Fitomi Release Notes
 
+**v1.4.5**
+
+2026-12-14
+
+- Added festive Christmas icon
+- New glass-style navigation
+- Choose your shopping list when adding recipe ingredients
+- Recipe to diary: servings default to 1
+
+---
+
+**v1.4.4**
+
+2026-10-23
+
+- Added a serving size calculator to recipes
+- Fixed bugs in the manual sync process
+
+---
+
 **v1.4.3**
 
 2026-10-20
